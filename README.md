@@ -2,7 +2,7 @@
 
 In 1854, cholera killed hundreds of people in Soho, London. John Snow mapped the deaths and pointed to the water pump on Broad Street. I rebuilt his evidence in Python as a story in six chapters, with interactive charts you can explore.
 
-![Cholera map](images/image.png)
+![Cholera map](Images/image.png)
 
 ## The question
 Could one pump explain this many deaths, and how strong is the evidence?
